@@ -1,0 +1,20 @@
+<div class="container p-5">
+  <div class="inner-container">
+    @if (!imageUrl){
+       <p>Ingresa una imagen a verificar</p>
+    }
+    @if(imageUrl){
+      <div>
+        <img [src]="" alt="">
+      </div>
+    }
+    <p>Prediccion</p>
+    <p>Error</p>
+
+    <input type="file" accept="image/" (change)={}>
+    <button (click)="{}" [disabled]="!fileImage" class="bg-blue-800 p-2 m-2 rounded-2xl text-white">
+      {{imageUrl ? "Identificar image": "subiendo imagen"}}
+
+    </button>
+  </div>
+</div>
